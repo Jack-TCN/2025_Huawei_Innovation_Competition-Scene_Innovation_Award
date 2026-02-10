@@ -1,0 +1,60 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "storeFile": "C:/Users/27476/.deveco/keystore.p12",
+          "storePassword": "0000001F064959398654427BEAEE4ACC3FF54F82701D1937A364679DB49D091F34A7AC1628ACAAE100AAEA1BF67AB9",
+          "keyAlias": "XinMao_app",
+          "keyPassword": "0000001FF063170118597D77974B1CF53D8D742B3E41BC96731742E905D280981971C17B6E6B92A705E01353D541E1",
+          "signAlg": "SHA256withECDSA",
+          "profile": "C:/Users/27476/.deveco/Debug_XinMaoDebug.p7b",
+          "certpath": "C:/Users/27476/.deveco/Debug_Xinmao.cer"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.0(20)",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "richeditor",
+      "srcPath": "./ohos_agcit/agcit_huawei_notes_richeditor/richeditor"
+    }
+  ]
+}
